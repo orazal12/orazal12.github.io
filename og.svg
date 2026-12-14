@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#f2efe7"/>
+  <path d="M96 96h-24v438h24M1104 96h24v438h-24" fill="none" stroke="#b4441f" stroke-width="10"/>
+  <circle cx="600" cy="315" r="26" fill="#171614"/>
+  <text x="96" y="190" fill="#171614" font-family="Georgia, serif" font-size="86" letter-spacing="-4">Orazal</text>
+  <text x="96" y="274" fill="#171614" font-family="Georgia, serif" font-size="44" letter-spacing="-1">Open-source tooling for</text>
+  <text x="96" y="338" fill="#b4441f" font-family="Georgia, serif" font-size="44" font-style="italic" letter-spacing="-1">the Luau ecosystem.</text>
+  <text x="96" y="512" fill="#6d675c" font-family="Consolas, monospace" font-size="22" letter-spacing="4">ORAZAL12.GITHUB.IO</text>
+</svg>

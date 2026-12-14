@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Orazal — Luau &amp; Rust tooling</title>
+  <meta name="description" content="Orazal builds open-source developer tools for the Luau ecosystem: decompilers, static analysis, and the glue that makes them usable.">
+  <meta name="theme-color" content="#f2efe7">
+  <meta property="og:title" content="Orazal — Luau &amp; Rust tooling">
+  <meta property="og:description" content="Open-source developer tools for the Luau ecosystem.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://orazal12.github.io">
+  <meta property="og:image" content="https://orazal12.github.io/og.svg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <a class="brand" href="/" aria-label="Orazal, home">
+      <svg class="brand-mark" viewBox="0 0 64 64" aria-hidden="true">
+        <path d="M22 14h-7v36h7M42 14h7v36h-7" fill="none" stroke="currentColor" stroke-width="4"/>
+        <circle cx="32" cy="32" r="5.5" fill="currentColor"/>
+      </svg>
+      <span class="brand-name">Orazal</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Toggle color theme" title="Toggle color theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"/>
+          <path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5Z"/>
+        </svg>
+      </button>
+      <a class="github-link" href="https://github.com/orazal12">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Independent developer · Luau &amp; Rust</p>
+        <h1 id="hero-title">Tools for the<br><em>Luau</em> ecosystem.</h1>
+        <p class="lede">I build decompilers, static analysis, and developer tooling that make Roblox projects easier to read, audit, and ship.</p>
+        <div class="hero-links">
+          <a class="button" href="#work">See the work <span aria-hidden="true">↓</span></a>
+          <a class="text-link" href="https://github.com/orazal12">github.com/orazal12 <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+
+      <aside class="hero-side" aria-label="Current project">
+        <p class="side-label">Currently building</p>
+        <p class="side-title">Luau Guard</p>
+        <p class="side-copy">A static analyzer that traces client-controlled values from Roblox remote events into dangerous sinks.</p>
+        <p class="status"><span class="status-dot" aria-hidden="true"></span> In development</p>
+      </aside>
+    </section>
+
+    <section id="work" class="section" aria-labelledby="work-title">
+      <header class="section-head">
+        <span class="section-index" aria-hidden="true">01</span>
+        <h2 id="work-title">Selected work</h2>
+        <p class="section-note">Open source, built in public.</p>
+      </header>
+
+      <div class="work-grid">
+        <article class="project project-featured">
+          <div class="project-meta">
+            <span class="project-role">Maintainer</span>
+            <span>2026</span>
+          </div>
+          <h3><a href="https://github.com/orazal12/TovekPro">TovekPro</a></h3>
+          <p class="project-copy">A readability-focused fork of the Tovek Luau decompiler. Adds OOP method recovery, semantic naming for Roblox APIs, cleaner control flow, and a one-flag <code>--pro</code> preset for output a human can actually read.</p>
+          <ul class="tags" aria-label="Technologies">
+            <li>Rust</li>
+            <li>Luau</li>
+            <li>Decompiler</li>
+          </ul>
+          <a class="project-link" href="https://github.com/orazal12/TovekPro">View repository <span aria-hidden="true">↗</span></a>
+        </article>
+
+        <article class="project">
+          <div class="project-meta">
+            <span class="project-role">In development</span>
+            <span>2026</span>
+          </div>
+          <h3><a href="https://github.com/orazal12/luau-guard">Luau Guard</a></h3>
+          <p class="project-copy">A Rust static analyzer for Roblox remote-event security. It follows client-controlled arguments into <code>require</code>, <code>loadstring</code>, and <code>Instance.new</code>, then reports the full path in text or JSON.</p>
+          <ul class="tags" aria-label="Technologies">
+            <li>Rust</li>
+            <li>Security</li>
+            <li>CLI</li>
+          </ul>
+          <a class="project-link" href="https://github.com/orazal12/luau-guard">View repository <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section id="about" class="section about" aria-labelledby="about-title">
+      <header class="section-head">
+        <span class="section-index" aria-hidden="true">02</span>
+        <h2 id="about-title">About</h2>
+        <p class="section-note">Why tooling, and how I build it.</p>
+      </header>
+
+      <div class="about-grid">
+        <div class="about-copy">
+          <p class="about-lead">I work at the boundary between a compiler and a person.</p>
+          <p>Most of my time goes into Luau tooling: decompiler output, static diagnostics, and the small details that decide whether a tool is trusted. I care about output that explains itself, limits that are written down, and behavior that can be reproduced.</p>
+          <p>My main project is <a href="https://github.com/orazal12/TovekPro">TovekPro</a>, a fork of the Tovek decompiler focused on readable Luau. I am currently building <a href="https://github.com/orazal12/luau-guard">Luau Guard</a> to bring the same standard to security review.</p>
+        </div>
+
+        <ul class="principles">
+          <li>
+            <span class="principle-index" aria-hidden="true">01</span>
+            <strong>Readable beats clever</strong>
+            <p>A diagnostic nobody understands is noise. Name the value, the path, and the fix.</p>
+          </li>
+          <li>
+            <span class="principle-index" aria-hidden="true">02</span>
+            <strong>Narrow scope</strong>
+            <p>Small tools that do one thing well, with the limits written down next to the feature.</p>
+          </li>
+          <li>
+            <span class="principle-index" aria-hidden="true">03</span>
+            <strong>Evidence over vibes</strong>
+            <p>Fixtures, tests, and reproducible output. If it cannot be checked, it is not finished.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="contact" aria-labelledby="contact-title">
+      <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Contact</p>
+      <h2 id="contact-title">Have a project, a bug,<br>or a question about Luau tooling?</h2>
+      <a class="contact-mail" href="mailto:orazal12@proton.me">orazal12@proton.me <span aria-hidden="true">↗</span></a>
+      <p class="contact-note">Email is best. I read everything, even when I am slow to reply.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Orazal</p>
+    <p>Built with plain HTML and CSS. No trackers.</p>
+    <a href="#main">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
+</body>
+</html>
